@@ -1,6 +1,6 @@
 {
-  "sha": "62c93ea7f42cdba2bee4d7171f632e1d231ead75",
-  "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/62c93ea7f42cdba2bee4d7171f632e1d231ead75",
+  "sha": "4fe3c6737c182ac3d3ed88874d1d65d1412bb67f",
+  "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/4fe3c6737c182ac3d3ed88874d1d65d1412bb67f",
   "tree": [
     {
       "path": ".gitattributes",
@@ -76,8 +76,8 @@
       "path": "packages",
       "mode": "040000",
       "type": "tree",
-      "sha": "53c825d3fb9c24f60cf0bc865fed6648f6dd9916",
-      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/53c825d3fb9c24f60cf0bc865fed6648f6dd9916"
+      "sha": "81dbf92b1f5d1bbfc8dcbc4b165d576d5ea72738",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/81dbf92b1f5d1bbfc8dcbc4b165d576d5ea72738"
     },
     {
       "path": "packages/.gitignore",
@@ -2245,8 +2245,8 @@
       "path": "packages/e",
       "mode": "040000",
       "type": "tree",
-      "sha": "38f90793e313219d5e3a1f5990fe7372a210890c",
-      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/38f90793e313219d5e3a1f5990fe7372a210890c"
+      "sha": "cf7a55a7dd4923442a03906f8bd6807fff605064",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/cf7a55a7dd4923442a03906f8bd6807fff605064"
     },
     {
       "path": "packages/e/edwardcharles.nativehtml",
@@ -2422,6 +2422,51 @@
       "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/eeaa46e4c2906623c700cec58e644662f2a9108a"
     },
     {
+      "path": "packages/e/eg.businesshours",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9f1c4804800318acd975ef6b8a9794f2b6d71a87",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/9f1c4804800318acd975ef6b8a9794f2b6d71a87"
+    },
+    {
+      "path": "packages/e/eg.businesshours/1.0.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "c6b454a495f6ab6b99e66fff71830ded0cd8923d",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/c6b454a495f6ab6b99e66fff71830ded0cd8923d"
+    },
+    {
+      "path": "packages/e/eg.businesshours/1.0.0/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d52a3217bfa074735d11ab2968a67c3c9465229d",
+      "size": 4543,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/d52a3217bfa074735d11ab2968a67c3c9465229d"
+    },
+    {
+      "path": "packages/e/eg.businesshours/1.0.0/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ed56cb5856b2f1df3f554b42b841ab83dd750fa4",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/ed56cb5856b2f1df3f554b42b841ab83dd750fa4"
+    },
+    {
+      "path": "packages/e/eg.businesshours/1.0.0/lib/functions.tmdl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1f7863dcab88c362b19e9ab3d91053a0fa68e4c7",
+      "size": 1729,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/1f7863dcab88c362b19e9ab3d91053a0fa68e4c7"
+    },
+    {
+      "path": "packages/e/eg.businesshours/1.0.0/manifest.daxlib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a2692b999920a88bd3308d2a0df597cd449a5b11",
+      "size": 660,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/a2692b999920a88bd3308d2a0df597cd449a5b11"
+    },
+    {
       "path": "packages/e/eg.cohort",
       "mode": "040000",
       "type": "tree",
@@ -2555,6 +2600,51 @@
       "sha": "86a59a6f8c98487e786e3e01d660df4d53b358e1",
       "size": 713,
       "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/86a59a6f8c98487e786e3e01d660df4d53b358e1"
+    },
+    {
+      "path": "packages/e/eg.eventsinprogress",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "156ff37b828c6bb95e5e597a0a3fae0d9fb285b9",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/156ff37b828c6bb95e5e597a0a3fae0d9fb285b9"
+    },
+    {
+      "path": "packages/e/eg.eventsinprogress/1.0.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "fef3d99cfd1da53e95330c0679758aff25c6f703",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/fef3d99cfd1da53e95330c0679758aff25c6f703"
+    },
+    {
+      "path": "packages/e/eg.eventsinprogress/1.0.0/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "ad566c8703a747194090a4a3484778f59c37524c",
+      "size": 5802,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/ad566c8703a747194090a4a3484778f59c37524c"
+    },
+    {
+      "path": "packages/e/eg.eventsinprogress/1.0.0/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "36efcc4597967d019e669518813d325c8e61e7d5",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/36efcc4597967d019e669518813d325c8e61e7d5"
+    },
+    {
+      "path": "packages/e/eg.eventsinprogress/1.0.0/lib/functions.tmdl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "1b3cfdb6b246cb9f4932ad71b627fb6be7a61ff4",
+      "size": 3979,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/1b3cfdb6b246cb9f4932ad71b627fb6be7a61ff4"
+    },
+    {
+      "path": "packages/e/eg.eventsinprogress/1.0.0/manifest.daxlib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2620867b63e865956315fed91b53330210eec569",
+      "size": 683,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/2620867b63e865956315fed91b53330210eec569"
     },
     {
       "path": "packages/e/eg.fill",
@@ -2737,6 +2827,51 @@
       "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/b7c0cb33833ef86c75a6ed54960cfa6fd00537c6"
     },
     {
+      "path": "packages/e/eg.likeforlike",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "ab6b5b8512179150844afb5ce7b9e3f06b52b728",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/ab6b5b8512179150844afb5ce7b9e3f06b52b728"
+    },
+    {
+      "path": "packages/e/eg.likeforlike/1.0.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "218f359088b3bb4dcce04f62724d77b522379a08",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/218f359088b3bb4dcce04f62724d77b522379a08"
+    },
+    {
+      "path": "packages/e/eg.likeforlike/1.0.0/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "e99874701ef38e7cb0ecf78bb104d9ec28f0e14f",
+      "size": 6035,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/e99874701ef38e7cb0ecf78bb104d9ec28f0e14f"
+    },
+    {
+      "path": "packages/e/eg.likeforlike/1.0.0/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "72e34e7feb5b7f433086388a98179b38d2b3b9f7",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/72e34e7feb5b7f433086388a98179b38d2b3b9f7"
+    },
+    {
+      "path": "packages/e/eg.likeforlike/1.0.0/lib/functions.tmdl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "215bc141b4793910135fb63a14b0180aab7234a3",
+      "size": 2113,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/215bc141b4793910135fb63a14b0180aab7234a3"
+    },
+    {
+      "path": "packages/e/eg.likeforlike/1.0.0/manifest.daxlib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "23605c8f4cfd0a1c09bbe2f9dfcaba43e762e39c",
+      "size": 714,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/23605c8f4cfd0a1c09bbe2f9dfcaba43e762e39c"
+    },
+    {
       "path": "packages/e/eg.mergedintervals",
       "mode": "040000",
       "type": "tree",
@@ -2825,6 +2960,51 @@
       "sha": "93ec8ef5dd642b8fc733be0582e8b20753586152",
       "size": 652,
       "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/93ec8ef5dd642b8fc733be0582e8b20753586152"
+    },
+    {
+      "path": "packages/e/eg.previousperiod",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "e27a80be58a3520c9f2241963bfd87ed5b402cdd",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/e27a80be58a3520c9f2241963bfd87ed5b402cdd"
+    },
+    {
+      "path": "packages/e/eg.previousperiod/1.0.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "a586df2c63e4cac7aa7a5692be3caab82b2572f4",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/a586df2c63e4cac7aa7a5692be3caab82b2572f4"
+    },
+    {
+      "path": "packages/e/eg.previousperiod/1.0.0/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "2dffe2fe84b27a0209c62e15c8ae3328d2aadd77",
+      "size": 6423,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/2dffe2fe84b27a0209c62e15c8ae3328d2aadd77"
+    },
+    {
+      "path": "packages/e/eg.previousperiod/1.0.0/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "8aac60937c680439b33d5d95b19ff7ac9880b9e2",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/8aac60937c680439b33d5d95b19ff7ac9880b9e2"
+    },
+    {
+      "path": "packages/e/eg.previousperiod/1.0.0/lib/functions.tmdl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "984ac1f4044cb161a9210db085a6237014183c5e",
+      "size": 1574,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/984ac1f4044cb161a9210db085a6237014183c5e"
+    },
+    {
+      "path": "packages/e/eg.previousperiod/1.0.0/manifest.daxlib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "8cffaad95aceae0f5e19eb76088ae9669d804e2e",
+      "size": 722,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/8cffaad95aceae0f5e19eb76088ae9669d804e2e"
     },
     {
       "path": "packages/e/eg.rankinlevel",
@@ -3007,6 +3187,51 @@
       "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/a69ca08805fe223ff632ffd0fbb912c28e5dec54"
     },
     {
+      "path": "packages/e/eg.topnothers",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6fa6adaaa1d0a49129f055dd894e131b34680e76",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/6fa6adaaa1d0a49129f055dd894e131b34680e76"
+    },
+    {
+      "path": "packages/e/eg.topnothers/1.0.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "9d8f8a4b80be360f7f33008f64d53fb67d2266d9",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/9d8f8a4b80be360f7f33008f64d53fb67d2266d9"
+    },
+    {
+      "path": "packages/e/eg.topnothers/1.0.0/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b47e52d60cfd4601bba0a505def6aea4c53723a6",
+      "size": 5924,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/b47e52d60cfd4601bba0a505def6aea4c53723a6"
+    },
+    {
+      "path": "packages/e/eg.topnothers/1.0.0/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "1fefb11db8ce9919e8f5d7e435a868b16f8a08aa",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/1fefb11db8ce9919e8f5d7e435a868b16f8a08aa"
+    },
+    {
+      "path": "packages/e/eg.topnothers/1.0.0/lib/functions.tmdl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "d2dbad405dffa8c004cfb39eb6631968a27071bb",
+      "size": 1883,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/d2dbad405dffa8c004cfb39eb6631968a27071bb"
+    },
+    {
+      "path": "packages/e/eg.topnothers/1.0.0/manifest.daxlib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "9920d0ba4e275ad1c42aef941a9f23e446980f58",
+      "size": 689,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/9920d0ba4e275ad1c42aef941a9f23e446980f58"
+    },
+    {
       "path": "packages/e/eg.ttest",
       "mode": "040000",
       "type": "tree",
@@ -3050,6 +3275,51 @@
       "sha": "219e3c2b978283b552dc480e6653919c215698d8",
       "size": 686,
       "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/219e3c2b978283b552dc480e6653919c215698d8"
+    },
+    {
+      "path": "packages/e/eg.workday",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "6343bd996ed9fe3b80fd2a2bf9042a9f3a8fe26a",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/6343bd996ed9fe3b80fd2a2bf9042a9f3a8fe26a"
+    },
+    {
+      "path": "packages/e/eg.workday/1.0.0",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "446642e794aea2c72ed407071b05ea5252888ca3",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/446642e794aea2c72ed407071b05ea5252888ca3"
+    },
+    {
+      "path": "packages/e/eg.workday/1.0.0/README.md",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "7fd183925d3d332149a16fc14fa01f902b22b03d",
+      "size": 3233,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/7fd183925d3d332149a16fc14fa01f902b22b03d"
+    },
+    {
+      "path": "packages/e/eg.workday/1.0.0/lib",
+      "mode": "040000",
+      "type": "tree",
+      "sha": "bf26ae6eb03499087d872cd860055551ccad0782",
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/trees/bf26ae6eb03499087d872cd860055551ccad0782"
+    },
+    {
+      "path": "packages/e/eg.workday/1.0.0/lib/functions.tmdl",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "a64fcd74e576b7b279bbcb77860129af048bfc80",
+      "size": 1372,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/a64fcd74e576b7b279bbcb77860129af048bfc80"
+    },
+    {
+      "path": "packages/e/eg.workday/1.0.0/manifest.daxlib",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "b48f4f2714cfdccef031000f7d42a42b5e3fabd0",
+      "size": 627,
+      "url": "https://api.github.com/repos/daxlib/daxlib/git/blobs/b48f4f2714cfdccef031000f7d42a42b5e3fabd0"
     },
     {
       "path": "packages/e/eg.ytddeaccumulate",
